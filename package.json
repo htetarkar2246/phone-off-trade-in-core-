@@ -1,0 +1,12 @@
+{
+  "name": "off-labs-trade-in-core-system",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix apps/internal-portal run dev",
+    "build": "npm --prefix apps/internal-portal run build",
+    "start": "npm --prefix apps/internal-portal run start",
+    "lint": "npm --prefix apps/internal-portal run lint",
+    "test": "npm --prefix apps/internal-portal run test"
+  }
+}
